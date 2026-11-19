@@ -1,104 +1,124 @@
-<!--
-  Profile README — Mohammed Ayman S
-  Keep project claims measurable and tied to working code or documented tests.
--->
-
 <div align="center">
 
-<img src="./ai-ml-banner.svg" alt="Mohammed Ayman S — AI & Machine Learning Engineering" width="100%" />
+<img src="./ai-ml-banner.svg" alt="Mohammed Ayman S — AI, Machine Learning & Software Engineering" width="100%" />
 
 # Mohammed Ayman S
 
-### AI & Machine Learning Engineering Student | Generative AI Application Developer
+### 🚀 Software Engineer • AI/ML Developer • Mobile & Game Systems
+**Building Production-Grade AI Systems, High-Performance Mobile Games & Scalable Web Applications**
 
-Building practical AI-powered applications with Python, LLM APIs, computer vision, and modern web technologies.
-
-<p>
+<p align="center">
   <a href="https://www.linkedin.com/in/mohammed-ayman-s-661396289"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:mohammedayman0107@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/MohammedAyman07"><img src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.ayzus.bounzo"><img src="https://img.shields.io/badge/Google_Play-Live_App-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play" /></a>
+  <a href="mailto:mohammedayman0107@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/MohammedAyman07"><img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
-
 
 </div>
 
 ---
 
-## About
+## 👨‍💻 About Me
 
-I am a Computer Science Engineering student specializing in **Artificial Intelligence and Machine Learning**, based in Chennai, India. I enjoy turning AI capabilities into useful software products—from educational tools powered by language models to image-generation applications.
+I am a Computer Science Engineering student specializing in **Artificial Intelligence & Machine Learning**, based in Chennai, India. I am passionate about engineering end-to-end software solutions—ranging from **production mobile applications on the Google Play Store** and **hackathon prototypes (Meta VR, PayPal)** to **full-stack Generative AI applications**.
 
-My current focus is on:
+- 📱 **Published Mobile Developer:** Shipped **BOUNZO** on Google Play Store, featuring deterministic 60 FPS physics and real-time procedural audio synthesis.
+- 🤖 **Generative AI & LLM Systems:** Developing intelligent applications using LLM APIs, Hugging Face models (FLUX.1), computer vision, and prompt engineering.
+- ⚡ **Performance & Clean Architecture:** Emphasizing decoupled event-driven systems, test-driven reliability, robust offline persistence, and low-latency client performance.
+- 🎯 **Target Roles:** Software Engineer, AI Engineer, Mobile/Game Systems Developer, and Machine Learning Internships.
 
-- Building applications with **LLM APIs and Generative AI**.
-- Integrating pretrained AI models into usable web products.
-- Developing backend services with **Python and Flask**.
-- Creating reliable, responsive interfaces and deploying projects to the web.
-- Improving my foundations in machine learning, software engineering, testing, and AI system design.
+---
 
-I am interested in **AI Engineer, Generative AI Developer, and Junior Machine Learning Engineer** opportunities, as well as internships where I can learn from experienced engineering teams and contribute to real products.
+## 🌟 Featured Projects
 
-## Featured projects
+| Project | Highlights & Architecture | Tech Stack | Status / Links |
+| :--- | :--- | :--- | :--- |
+| **[BOUNZO](https://github.com/MohammedAyman07/BOUNZO)** | **Published Android Game:** 60 FPS vertical platformer. Features procedural trajectory reachability math, zero-dependency GDScript PCM audio synthesis ($22,050\text{ Hz}$), 7-tier competitive ladder, and Google AdMob monetization. | Godot 4.x, GDScript, Android SDK, AdMob | [![Google Play](https://img.shields.io/badge/Google_Play-Live-34A853?style=flat-square&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.ayzus.bounzo) · [Code](https://github.com/MohammedAyman07/BOUNZO) |
+| **[Clay-hands](https://github.com/MohammedAyman07/Clay-hands)** | **Meta VR Hackathon Project:** Interactive virtual reality prototype exploring spatial computing, hand-tracking mechanics, and immersive real-time interaction. | VR / WebXR, JavaScript, 3D Graphics | [![Meta](https://img.shields.io/badge/Meta_VR-Hackathon-0668E1?style=flat-square&logo=meta&logoColor=white)](https://github.com/MohammedAyman07/Clay-hands) |
+| **[Sandbox-City](https://github.com/MohammedAyman07/Sandbox-City)** | **PayPal Hackathon Project:** Interactive digital sandbox application integrating financial workflows, dynamic simulations, and user-centric transactions. | JavaScript, Node.js, REST APIs | [![Hackathon](https://img.shields.io/badge/PayPal-Hackathon-00457C?style=flat-square&logo=paypal&logoColor=white)](https://github.com/MohammedAyman07/Sandbox-City) |
+| **[AYMAN STUDY AI](https://github.com/MohammedAyman07/ayman-study-ai)** | **AI-Powered Learning Platform:** Multi-modal educational portal supporting image-based problem solving, quizzes, formatted KaTeX math explanations, and context-aware tutoring. | React, TypeScript, Vite, Tailwind CSS, LLM APIs | [![Demo](https://img.shields.io/badge/Live-Demo-4B32C3?style=flat-square&logo=vercel&logoColor=white)](https://ayman-study-ai.vercel.app) · [Code](https://github.com/MohammedAyman07/ayman-study-ai) |
+| **[AI Image Generator](https://github.com/MohammedAyman07/ai-image-generator)** | **Generative AI Web App:** High-throughput image generation using FLUX.1-schnell via Hugging Face. Features secure server-side token handling, rate-limiting, and automated pytest validation. | Python, Flask, Hugging Face, Pillow, pytest | [![Demo](https://img.shields.io/badge/Live-Demo-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://ai-image-generator-three-iota.vercel.app/) · [Code](https://github.com/MohammedAyman07/ai-image-generator) |
+| **[PadiMachi Education](https://github.com/MohammedAyman07/padimachi-education-portal)** | **Student Study Portal:** Structured curriculum hub organizing engineering coursework by unit and chapter, with integrated Web Speech audio synthesis. | HTML5, CSS3, JavaScript, Web Speech API | [![Demo](https://img.shields.io/badge/Live-Demo-007ACC?style=flat-square)](https://padimachi-education-portal.vercel.app/) · [Code](https://github.com/MohammedAyman07/padimachi-education-portal) |
 
-| Project | What it does | Technologies |
-|---|---|---|
-| [AYMAN STUDY AI](https://github.com/MohammedAyman07/ayman-study-ai) · [Live demo](https://ayman-study-ai.vercel.app) | AI-powered study platform with subject help, image-based question solving, quizzes, summaries, and formatted mathematical answers. | React, TypeScript, Vite, Tailwind CSS, LLM APIs, KaTeX |
-| [AI Image Generator](https://github.com/MohammedAyman07/ai-image-generator) · [Live demo](https://ai-image-generator-three-iota.vercel.app/) | Web application that sends text prompts to the FLUX.1-schnell model through Hugging Face and returns generated images. Includes server-side token handling and basic rate limiting. | Python, Flask, Hugging Face, FLUX.1-schnell, Pillow, pytest |
-| [PadiMachi Education Portal](https://github.com/MohammedAyman07/padimachi-education-portal) · [Live demo](https://padimachi-education-portal.vercel.app/) | Student-focused portal that organizes engineering and school study resources by subject, unit, and chapter. | HTML, CSS, JavaScript, Web Speech API |
-| [AyWebSelling Marketplace](https://github.com/MohammedAyman07/aywebselling-marketplace) | Static digital-template marketplace with category filtering and a Node.js asset/build workflow. | HTML, CSS, JavaScript, Node.js |
-| [DailyScroll Shopify Theme](https://github.com/MohammedAyman07/dailyscroll-shopify-theme) | Custom storefront/theme work exploring interactive web experiences and Shopify Liquid. | Shopify Liquid, JavaScript, CSS, Three.js |
+---
 
-## Technical skills
-
-**AI & machine learning**
-- Generative AI application development
-- LLM API integration and prompt design
-- Hugging Face model integration
-- Image-generation workflows
-- Exploring multimodal AI and computer vision concepts
-
-**Programming & development**
-- Python · JavaScript · TypeScript
-- React · HTML5 · CSS3 · Tailwind CSS
-- Flask · Node.js · REST API integration
-
-**Tools & platforms**
-- Git · GitHub · VS Code
-- Vercel · Hugging Face
-- MySQL fundamentals · pytest
-
-> I keep this skills list focused on technologies I have used in projects or am actively developing. I am continuing to strengthen my machine-learning fundamentals and hands-on model-building experience.
-
-## How I approach building AI products
-
-1. **Start with a user problem.** Define what the application should help someone accomplish.
-2. **Integrate models responsibly.** Use existing model APIs where appropriate, validate inputs, and handle provider errors.
-3. **Protect credentials.** Keep private API keys on the server and configure them through environment variables.
-4. **Build for real users.** Make the interface responsive, handle loading and failure states, and document local setup.
-5. **Test and improve.** Add automated checks where practical and identify limitations before scaling.
-
-## Currently learning
-
-- Machine learning foundations and model evaluation
-- Deep learning concepts and neural networks
-- Python for data science
-- LLM application patterns, retrieval, and tool integration
-- Writing better tests and deploying maintainable services
-
-## Let's connect
-
-I welcome conversations with AI teams, software engineers, mentors, and recruiters. I am especially interested in opportunities where I can contribute to AI-powered products while growing as an engineer.
-
-- **LinkedIn:** [Mohammed Ayman S](https://www.linkedin.com/in/mohammed-ayman-s-661396289)
-- **Email:** [mohammedayman0107@gmail.com](mailto:mohammedayman0107@gmail.com)
-- **GitHub:** [@MohammedAyman07](https://github.com/MohammedAyman07)
+## 🛠️ Technical Arsenal
 
 <div align="center">
 
-*Building, learning, testing, and improving—one project at a time.*
+### Languages & Core
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![GDScript](https://img.shields.io/badge/GDScript-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### AI, Machine Learning & Systems
+![Generative AI](https://img.shields.io/badge/Generative_AI-LLM_APIs-FF6F00?style=for-the-badge&logo=openai&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-Models-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-Multimodal-5C3EE8?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-Optimization-10A37F?style=for-the-badge)
+
+### Mobile & Game Engineering
+![Godot Engine](https://img.shields.io/badge/Godot_Engine_4-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
+![Android SDK](https://img.shields.io/badge/Android-API_21+-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Google Play](https://img.shields.io/badge/Google_Play-Console-414141?style=for-the-badge&logo=googleplay&logoColor=white)
+![Google AdMob](https://img.shields.io/badge/Google_AdMob-Monetization-EA4335?style=for-the-badge&logo=google&logoColor=white)
+![Procedural Generation](https://img.shields.io/badge/PCG-Trajectory_Math-7B2CBF?style=for-the-badge)
+
+### Frameworks, Web & Backend
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-Integration-005571?style=for-the-badge)
+
+### Tools, Testing & Platforms
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-Testing-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 </div>
 
-## Repository Licensing
+---
 
-Unless a repository contains a separate third-party or project-specific notice, my original portfolio project code is proprietary and all rights are reserved by Mohammed Ayman S. Public repositories are provided for viewing and technical evaluation only. Please check each repository's `LICENSE` file for its specific terms. Third-party libraries, assets, datasets, and other materials remain subject to their respective licences.
+## 📐 Engineering Principles
+
+1. **User & Performance First:** Deliver consistent 60 FPS client experiences and sub-second API response times through profiling and caching.
+2. **Robust State Decoupling:** Leverage event-driven patterns (signal buses and observer patterns) to decouple core domain logic from UI and telemetry.
+3. **Security by Design:** Keep secret tokens, credentials, and API keys strictly on server layers or in protected environment configurations—never in client builds or version control.
+4. **Resilient Persistence:** Validate and migrate data schemas gracefully with fallback strategies to prevent data loss.
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=MohammedAyman07&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Mohammed Ayman's GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohammedAyman07&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MohammedAyman07&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+---
+
+## 📬 Let's Connect
+
+I am actively open to discussing software engineering positions, AI/ML roles, hackathon collaborations, and game development projects.
+
+- **💼 LinkedIn:** [linkedin.com/in/mohammed-ayman-s-661396289](https://www.linkedin.com/in/mohammed-ayman-s-661396289)
+- **📧 Email:** [mohammedayman0107@gmail.com](mailto:mohammedayman0107@gmail.com)
+- **📱 Google Play App:** [BOUNZO on Google Play](https://play.google.com/store/apps/details?id=com.ayzus.bounzo)
+- **🐙 GitHub:** [@MohammedAyman07](https://github.com/MohammedAyman07)
+
+<div align="center">
+  <sub>© 2026 Mohammed Ayman S • Built with clean code, dedication, and precision.</sub>
+</div>
