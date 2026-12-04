@@ -16,21 +16,19 @@ A reproducible Python mini-project that demonstrates **unsupervised clustering**
 
 The Decision Tree correctly classified 28 of the 30 held-out Iris samples. The two errors were one *versicolor* sample predicted as *virginica* and one *virginica* sample predicted as *versicolor*. This is the result for the recorded split and random seed, not a guarantee of future performance.
 
-## Reproducible outputs
+## Visual results
 
-The script generates the following files in `results/`:
+### K-Means clustering
 
-- `run_output.txt` - dataset details, metrics, confusion matrix, cluster labels, and centroids.
-- `kmeans_clusters.png` and `kmeans_clusters.svg` - the nine coordinate points, cluster assignments, and centroids.
-- `iris_confusion_matrix.png` and `iris_confusion_matrix.svg` - actual versus predicted Iris classes.
+The points are grouped by their distance from the learned centroids. Point numbers identify the original observations; cluster numbers are arbitrary identifiers, not class rankings.
 
-The recorded confusion matrix (actual classes in rows, predicted classes in columns) is:
+![K-Means clusters and centroids](results/kmeans_clusters.svg)
 
-```text
-[[10  0  0]
- [ 0  9  1]
- [ 0  1  9]]
-```
+### Iris Decision Tree evaluation
+
+Rows show the actual class and columns show the predicted class. The diagonal cells are correct predictions; off-diagonal cells are errors.
+
+![Iris confusion matrix](results/iris_confusion_matrix.svg)
 
 ## What this project demonstrates
 
@@ -72,6 +70,14 @@ The recorded confusion matrix (actual classes in rows, predicted classes in colu
    python -m pip install -r requirements.txt
    python run_ml_miniproject.py
    ```
+
+### Run the automated checks
+
+The repository includes standard-library `unittest` checks for the split sizes, K-Means outputs, Iris evaluation, and generated plot files:
+
+```bash
+python -m unittest discover -s tests -v
+```
 
 The program creates a `results/` folder containing:
 
@@ -120,13 +126,18 @@ The confusion matrix and classification report are included because accuracy alo
 ├── run_ml_miniproject.py
 ├── requirements.txt
 ├── .gitignore
+├── report/
+│   └── Mohammed_Ayman_ML_Report_Public.pdf
 └── results/
-    └── run_output.txt
+    ├── run_output.txt
+    ├── kmeans_clusters.png
+    └── iris_confusion_matrix.png
 ```
 
-## Course context and source material
+## Report and source material
 
-This is an academic mini-project for II Year / III Semester (Academic Year 2026-2027). The practical examples are based on the course materials *Machine Learning Basics (Day 1)* and *Day 4 - Unsupervised Learning & Model Evaluation*. Personal registration details are intentionally not included in this public repository.
+The `report/` folder contains the academic report prepared for this mini-project. The public copy has the student registration number removed. The practical examples are based on the course materials *Machine Learning Basics (Day 1)* and *Day 4 - Unsupervised Learning & Model Evaluation*.
+
 ---
 
 **A note on ownership and scope:** This repository documents a course mini-project and its Python implementation. It is intended to show the concepts practiced, the code used, how to reproduce the outputs, and the limitations of the experiment accurately.
