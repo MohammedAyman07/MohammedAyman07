@@ -126,18 +126,17 @@ The confusion matrix and classification report are included because accuracy alo
 ├── run_ml_miniproject.py
 ├── requirements.txt
 ├── .gitignore
-├── report/
-│   └── Mohammed_Ayman_ML_Report_Public.pdf
+├── tests/
+│   └── test_ml_miniproject.py
 └── results/
     ├── run_output.txt
-    ├── kmeans_clusters.png
-    └── iris_confusion_matrix.png
+    ├── kmeans_clusters.svg
+    └── iris_confusion_matrix.svg
 ```
 
-## Report and source material
+## Course context and report
 
-The `report/` folder contains the academic report prepared for this mini-project. The public copy has the student registration number removed. The practical examples are based on the course materials *Machine Learning Basics (Day 1)* and *Day 4 - Unsupervised Learning & Model Evaluation*.
-
+This is an academic mini-project for II Year / III Semester (Academic Year 2026-2027). The practical examples are based on the course materials *Machine Learning Basics (Day 1)* and *Day 4 - Unsupervised Learning & Model Evaluation*. A privacy-redacted PDF report is included in the downloadable project package shared alongside this repository; it is not stored as a binary file in this GitHub directory. Personal registration details are intentionally not included in the public files.
 ---
 
 **A note on ownership and scope:** This repository documents a course mini-project and its Python implementation. It is intended to show the concepts practiced, the code used, how to reproduce the outputs, and the limitations of the experiment accurately.
