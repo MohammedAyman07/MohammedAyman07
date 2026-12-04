@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" role="img" aria-labelledby="title desc">
+  <title id="title">K-Means clustering of nine coordinate observations</title>
+  <desc id="desc">Nine points assigned to three K-Means clusters, with centroid markers. Points 1 to 3 are in cluster 1, points 4 to 6 and 9 are in cluster 2, and points 7 and 8 are in cluster 3.</desc>
+  <rect width="760" height="520" fill="#ffffff"/>
+  <text x="380" y="38" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#172033">K-Means clustering - nine input observations</text>
+  <g stroke="#d9e0e8" stroke-width="1">
+    <path d="M105 95H675 M105 155H675 M105 215H675 M105 275H675 M105 335H675 M105 395H675"/>
+    <path d="M105 95V395 M209 95V395 M313 95V395 M417 95V395 M521 95V395 M625 95V395"/>
+  </g>
+  <g stroke="#263445" stroke-width="2" fill="none"><path d="M105 95V395H675"/></g>
+  <g fill="#263445" font-family="Arial,sans-serif" font-size="13">
+    <text x="105" y="418" text-anchor="middle">0</text><text x="209" y="418" text-anchor="middle">2</text><text x="313" y="418" text-anchor="middle">4</text><text x="417" y="418" text-anchor="middle">6</text><text x="521" y="418" text-anchor="middle">8</text><text x="625" y="418" text-anchor="middle">10</text>
+    <text x="90" y="400" text-anchor="end">0</text><text x="90" y="340" text-anchor="end">2</text><text x="90" y="280" text-anchor="end">4</text><text x="90" y="220" text-anchor="end">6</text><text x="90" y="160" text-anchor="end">8</text><text x="90" y="100" text-anchor="end">10</text>
+    <text x="390" y="458" text-anchor="middle" font-size="15">Feature 1</text>
+    <text x="30" y="245" text-anchor="middle" font-size="15" transform="rotate(-90 30 245)">Feature 2</text>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">
+    <g fill="#1f77b4"><circle cx="209" cy="305" r="8"/><circle cx="261" cy="275" r="8"/><circle cx="261" cy="335" r="8"/></g>
+    <g fill="#ff7f0e"><circle cx="521" cy="155" r="8"/><circle cx="573" cy="95" r="8"/><circle cx="521" cy="125" r="8"/><circle cx="625" cy="125" r="8"/></g>
+    <g fill="#2ca02c"><circle cx="157" cy="365" r="8"/><circle cx="209" cy="365" r="8"/></g>
+    <g fill="#14202d"><text x="209" y="292">1</text><text x="261" y="258">2</text><text x="261" y="353">3</text><text x="521" y="141">4</text><text x="573" y="80">5</text><text x="521" y="111">6</text><text x="157" y="351">7</text><text x="209" y="351">8</text><text x="625" y="111">9</text></g>
+  </g>
+  <g stroke="#9b2226" stroke-width="5" stroke-linecap="round">
+    <path d="M238 299l16 16m0-16l-16 16"/><path d="M552 115l16 16m0-16l-16 16"/><path d="M170 350l16 16m0-16l-16 16"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="13" fill="#243244">
+    <circle cx="145" cy="482" r="7" fill="#1f77b4"/><text x="159" y="487">Cluster 1</text>
+    <circle cx="260" cy="482" r="7" fill="#ff7f0e"/><text x="274" y="487">Cluster 2</text>
+    <circle cx="375" cy="482" r="7" fill="#2ca02c"/><text x="389" y="487">Cluster 3</text>
+    <path d="M496 475l14 14m0-14l-14 14" stroke="#9b2226" stroke-width="4" stroke-linecap="round"/><text x="518" y="487">Centroids</text>
+  </g>
+</svg>
