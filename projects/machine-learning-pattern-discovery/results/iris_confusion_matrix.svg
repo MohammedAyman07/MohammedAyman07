@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 500" role="img" aria-labelledby="title desc">
+  <title id="title">Iris Decision Tree confusion matrix</title>
+  <desc id="desc">Actual classes are rows and predicted classes are columns. Values are 10 0 0 for setosa, 0 9 1 for versicolor, and 0 1 9 for virginica.</desc>
+  <rect width="680" height="500" fill="#ffffff"/>
+  <text x="340" y="42" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#172033">Decision Tree - Iris confusion matrix</text>
+  <text x="415" y="100" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#263445">Predicted class</text>
+  <text x="70" y="270" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#263445" transform="rotate(-90 70 270)">Actual class</text>
+  <g font-family="Arial,sans-serif" font-size="15" fill="#263445" text-anchor="middle">
+    <text x="265" y="145">setosa</text><text x="415" y="145">versicolor</text><text x="565" y="145">virginica</text>
+    <text x="155" y="215" text-anchor="end">setosa</text><text x="155" y="365" text-anchor="end">versicolor</text><text x="155" y="465" text-anchor="end">virginica</text>
+  </g>
+  <g stroke="#ffffff" stroke-width="3">
+    <rect x="190" y="160" width="150" height="100" fill="#2a9d8f"/>
+    <rect x="340" y="160" width="150" height="100" fill="#f1f4f7"/>
+    <rect x="490" y="160" width="150" height="100" fill="#f1f4f7"/>
+    <rect x="190" y="260" width="150" height="100" fill="#f1f4f7"/>
+    <rect x="340" y="260" width="150" height="100" fill="#2a9d8f"/>
+    <rect x="490" y="260" width="150" height="100" fill="#e9a23b"/>
+    <rect x="190" y="360" width="150" height="100" fill="#f1f4f7"/>
+    <rect x="340" y="360" width="150" height="100" fill="#e9a23b"/>
+    <rect x="490" y="360" width="150" height="100" fill="#2a9d8f"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-weight="700" font-size="26" text-anchor="middle" dominant-baseline="middle" fill="#15202b">
+    <text x="265" y="210" fill="#ffffff">10</text><text x="415" y="210">0</text><text x="565" y="210">0</text>
+    <text x="265" y="310">0</text><text x="415" y="310" fill="#ffffff">9</text><text x="565" y="310">1</text>
+    <text x="265" y="410">0</text><text x="415" y="410">1</text><text x="565" y="410" fill="#ffffff">9</text>
+  </g>
+  <text x="340" y="488" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#566477">28 correct predictions / 30 test observations = 93.33% accuracy</text>
+</svg>
