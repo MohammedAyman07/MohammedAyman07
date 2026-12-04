@@ -44,7 +44,14 @@ Rows show the actual class and columns show the predicted class. The diagonal ce
 
 **Requirements:** Python 3.10 or later.
 
-1. Clone or download this repository folder.
+1. Clone your portfolio repository and move into this project directory:
+
+   ```bash
+   git clone https://github.com/MohammedAyman07/MohammedAyman07.git
+   cd MohammedAyman07/projects/machine-learning-pattern-discovery
+   ```
+
+   Or download this project folder from GitHub.
 2. Open a terminal in the project directory.
 3. Create and activate a virtual environment (recommended):
 
@@ -71,6 +78,10 @@ Rows show the actual class and columns show the predicted class. The diagonal ce
    python run_ml_miniproject.py
    ```
 
+## Continuous integration
+
+A GitHub Actions workflow runs the automated checks when this project changes in a push or pull request. The same checks can also be run locally with the command below.
+
 ### Run the automated checks
 
 The repository includes standard-library `unittest` checks for the split sizes, K-Means outputs, Iris evaluation, and generated plot files:
@@ -79,7 +90,7 @@ The repository includes standard-library `unittest` checks for the split sizes, 
 python -m unittest discover -s tests -v
 ```
 
-The program creates a `results/` folder containing:
+The repository includes the recorded `results/run_output.txt` and the two SVG visualizations displayed above. Running the script creates or refreshes these files in `results/`:
 
 - `run_output.txt` - dataset details, metrics, confusion matrix, cluster labels, and centroids.
 - `kmeans_clusters.png` and `kmeans_clusters.svg` - scatter plot of the three learned clusters and their centroids.
@@ -126,17 +137,18 @@ The confusion matrix and classification report are included because accuracy alo
 ├── run_ml_miniproject.py
 ├── requirements.txt
 ├── .gitignore
-├── tests/
-│   └── test_ml_miniproject.py
+├── report/
+│   └── Mohammed_Ayman_ML_Report_Public.pdf
 └── results/
     ├── run_output.txt
-    ├── kmeans_clusters.svg
-    └── iris_confusion_matrix.svg
+    ├── kmeans_clusters.png
+    └── iris_confusion_matrix.png
 ```
 
-## Course context and report
+## Report and source material
 
-This is an academic mini-project for II Year / III Semester (Academic Year 2026-2027). The practical examples are based on the course materials *Machine Learning Basics (Day 1)* and *Day 4 - Unsupervised Learning & Model Evaluation*. A privacy-redacted PDF report is included in the downloadable project package shared alongside this repository; it is not stored as a binary file in this GitHub directory. Personal registration details are intentionally not included in the public files.
+The `report/` folder contains the academic report prepared for this mini-project. The public copy has the student registration number removed. The practical examples are based on the course materials *Machine Learning Basics (Day 1)* and *Day 4 - Unsupervised Learning & Model Evaluation*.
+
 ---
 
 **A note on ownership and scope:** This repository documents a course mini-project and its Python implementation. It is intended to show the concepts practiced, the code used, how to reproduce the outputs, and the limitations of the experiment accurately.
